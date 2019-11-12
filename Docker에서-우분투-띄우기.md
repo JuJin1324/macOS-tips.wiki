@@ -1,4 +1,3 @@
-# Docker에서 우분투 띄우기
 ### docker에서 우분투 볼륨으로 사용할 디렉토리 생성
 * 예시 디렉터리 : `/Users/jujin/Documents/dev/docker_volume`
 ```bash
