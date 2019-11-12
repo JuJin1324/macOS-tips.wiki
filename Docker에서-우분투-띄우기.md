@@ -40,6 +40,7 @@ $ docker build -t arm-builder
 $ apt-get udpate
 $ apt-get install vim
 $ apt-get install openssh-server
+$ apt-get install net-tools
 ```
 
 * 참고사이트 : [링크](https://www.slideshare.net/iFunFactory/docker-linux-linux-66590915)
