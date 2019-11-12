@@ -33,7 +33,7 @@ $ docker build --rm -t arm-builder
 ```
 
 ### 컨테이너 실행
-`$ docker run -it -p 22:22 --rm -v /Users/jujin/Documents/dev/docker_volume arm-builder`
+`$ docker run -it -p 4322:22 --rm -v /Users/jujin/Documents/dev/docker_volume arm-builder`
 
 ### 컨테이너 내부 기본 애플리케이션 설치
 ```bash
